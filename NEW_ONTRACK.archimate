@@ -634,19 +634,19 @@
       <child xsi:type="canvas:CanvasModelBlock" id="id-33c49fc7cd8c4a5eb4e47ac6d13c1c03" textAlignment="1" fillColor="#ffffff" borderColor="#5c5c5c">
         <bounds x="10" y="10" width="200" height="440"/>
         <child xsi:type="canvas:CanvasModelSticky" id="id-be68da26610f4ef3b800206c9d9b065e" fillColor="#fde9d9" borderColor="#9a9a9a" textPosition="1">
-          <bounds x="8" y="26" width="184" height="44"/>
+          <bounds x="12" y="26" width="184" height="44"/>
           <content>Carriers: bpost, PostNL, DHL, DPD, GLS</content>
         </child>
         <child xsi:type="canvas:CanvasModelSticky" id="id-a3d43f0a276c4d95a60fa86ccd5614fb" fillColor="#fde9d9" borderColor="#9a9a9a" textPosition="1">
-          <bounds x="8" y="76" width="184" height="44"/>
+          <bounds x="12" y="69" width="184" height="44"/>
           <content>Webshops (checkout integration)</content>
         </child>
         <child xsi:type="canvas:CanvasModelSticky" id="id-afc8d4d16c464bd9881673506cb86343" fillColor="#fde9d9" borderColor="#9a9a9a" textPosition="1">
-          <bounds x="8" y="126" width="184" height="44"/>
+          <bounds x="12" y="112" width="184" height="44"/>
           <content>Pickup point networks</content>
         </child>
         <child xsi:type="canvas:CanvasModelSticky" id="id-31f2bc59068c46ccbc55eadd5f5b6715" fillColor="#fde9d9" borderColor="#9a9a9a" textPosition="1">
-          <bounds x="8" y="176" width="184" height="44"/>
+          <bounds x="12" y="156" width="184" height="44"/>
           <content>Cloud and messaging providers</content>
         </child>
         <content>Key partners</content>
@@ -654,19 +654,19 @@
       <child xsi:type="canvas:CanvasModelBlock" id="id-a0c216c8487d45b8b7c9473fe31d6ba5" textAlignment="1" fillColor="#ffffff" borderColor="#5c5c5c">
         <bounds x="214" y="10" width="200" height="220"/>
         <child xsi:type="canvas:CanvasModelSticky" id="id-6f39254cd59a403dbb496764316ca3a9" fillColor="#fde9d9" borderColor="#9a9a9a" textPosition="1">
-          <bounds x="8" y="26" width="184" height="34"/>
+          <bounds x="8" y="24" width="184" height="35"/>
           <content>Maintain carrier connectors</content>
         </child>
         <child xsi:type="canvas:CanvasModelSticky" id="id-8424d02df16f4aab8772ddcc5f92e5b6" fillColor="#fde9d9" borderColor="#9a9a9a" textPosition="1">
-          <bounds x="8" y="64" width="184" height="34"/>
+          <bounds x="8" y="58" width="184" height="34"/>
           <content>Improve the decision model</content>
         </child>
         <child xsi:type="canvas:CanvasModelSticky" id="id-b65b0e2686f24d2d9cb42529803f782b" fillColor="#fde9d9" borderColor="#9a9a9a" textPosition="1">
-          <bounds x="8" y="102" width="184" height="34"/>
+          <bounds x="8" y="91" width="184" height="49"/>
           <content>Onboard recipients, manage profiles</content>
         </child>
         <child xsi:type="canvas:CanvasModelSticky" id="id-af4458a1f77a481da00659d0f4277e57" fillColor="#fde9d9" borderColor="#9a9a9a" textPosition="1">
-          <bounds x="8" y="140" width="184" height="34"/>
+          <bounds x="8" y="139" width="184" height="49"/>
           <content>Sign and serve carriers and webshops</content>
         </child>
         <content>Key activities</content>
@@ -678,19 +678,19 @@
           <content>Carrier connectors</content>
         </child>
         <child xsi:type="canvas:CanvasModelSticky" id="id-7911f2d2f85c456389189c2ba9ce5f7f" fillColor="#fde9d9" borderColor="#9a9a9a" textPosition="1">
-          <bounds x="8" y="60" width="184" height="30"/>
+          <bounds x="8" y="55" width="184" height="30"/>
           <content>Recipient profiles</content>
         </child>
         <child xsi:type="canvas:CanvasModelSticky" id="id-de95bc09272749a68f7a7ad275ecd6cd" fillColor="#fde9d9" borderColor="#9a9a9a" textPosition="1">
-          <bounds x="8" y="94" width="184" height="30"/>
+          <bounds x="8" y="84" width="184" height="30"/>
           <content>Parcel data</content>
         </child>
         <child xsi:type="canvas:CanvasModelSticky" id="id-6c15b7fdc1ba4501b00cf7e2b09e3ce6" fillColor="#fde9d9" borderColor="#9a9a9a" textPosition="1">
-          <bounds x="8" y="128" width="184" height="30"/>
+          <bounds x="8" y="113" width="184" height="30"/>
           <content>Decision model</content>
         </child>
         <child xsi:type="canvas:CanvasModelSticky" id="id-9be50225d9124f66a7ba378b5a8144c7" fillColor="#fde9d9" borderColor="#9a9a9a" textPosition="1">
-          <bounds x="8" y="162" width="184" height="30"/>
+          <bounds x="8" y="142" width="184" height="30"/>
           <content>Partner contracts</content>
         </child>
         <content>Key resources</content>
@@ -702,23 +702,23 @@
           <content>Recipients: all parcels in one app</content>
         </child>
         <child xsi:type="canvas:CanvasModelSticky" id="id-a7c070e0472a4b0095285d22edbb2923" fillColor="#dbe5f1" borderColor="#9a9a9a" textPosition="1">
-          <bounds x="8" y="88" width="184" height="54"/>
+          <bounds x="8" y="79" width="184" height="54"/>
           <content>Recipients: fewer missed deliveries</content>
         </child>
         <child xsi:type="canvas:CanvasModelSticky" id="id-1cc6e3c17cb04d3eb51e3e74787e88fd" fillColor="#dbe5f1" borderColor="#9a9a9a" textPosition="1">
-          <bounds x="8" y="150" width="184" height="54"/>
+          <bounds x="8" y="132" width="184" height="54"/>
           <content>Carriers and webshops: fewer failed first attempts</content>
         </child>
         <child xsi:type="canvas:CanvasModelSticky" id="id-4d345b00ff534d5b955fb0ae3bcc9beb" fillColor="#dbe5f1" borderColor="#9a9a9a" textPosition="1">
-          <bounds x="8" y="212" width="184" height="54"/>
+          <bounds x="8" y="185" width="184" height="54"/>
           <content>Carriers and webshops: lower cost per delivered parcel</content>
         </child>
         <child xsi:type="canvas:CanvasModelSticky" id="id-467cc7d51c2b41c7a9304f434f4fee95" fillColor="#dbe5f1" borderColor="#9a9a9a" textPosition="1">
-          <bounds x="8" y="274" width="184" height="54"/>
+          <bounds x="8" y="238" width="184" height="54"/>
           <content>Pickup points: more parcels directed to them</content>
         </child>
         <child xsi:type="canvas:CanvasModelSticky" id="id-bee93060f45842d4b680d7bad5e96c6a" fillColor="#dbe5f1" borderColor="#9a9a9a" textPosition="1">
-          <bounds x="8" y="336" width="184" height="54"/>
+          <bounds x="8" y="291" width="184" height="54"/>
           <content>Everyone: privacy by design, opt-in profile</content>
         </child>
         <content>Value propositions</content>
@@ -730,15 +730,15 @@
           <content>Self-service app</content>
         </child>
         <child xsi:type="canvas:CanvasModelSticky" id="id-10a860aca2934620bf6bcc912bc32759" fillColor="#e2efda" borderColor="#9a9a9a" textPosition="1">
-          <bounds x="8" y="64" width="184" height="34"/>
+          <bounds x="8" y="59" width="184" height="34"/>
           <content>Parcel notifications</content>
         </child>
         <child xsi:type="canvas:CanvasModelSticky" id="id-66560011c2f242babbed62f1c1368526" fillColor="#e2efda" borderColor="#9a9a9a" textPosition="1">
-          <bounds x="8" y="102" width="184" height="34"/>
+          <bounds x="8" y="92" width="184" height="34"/>
           <content>Recipient controls own data</content>
         </child>
         <child xsi:type="canvas:CanvasModelSticky" id="id-9d31c5de28164a8e9500d93c4cb7bbfc" fillColor="#e2efda" borderColor="#9a9a9a" textPosition="1">
-          <bounds x="8" y="140" width="184" height="34"/>
+          <bounds x="8" y="125" width="184" height="44"/>
           <content>Account management for partners</content>
         </child>
         <content>Customer relationships</content>
@@ -750,15 +750,15 @@
           <content>Mobile app in the app stores</content>
         </child>
         <child xsi:type="canvas:CanvasModelSticky" id="id-94e31a395aea414b9ed6d1e41c33c308" fillColor="#e2efda" borderColor="#9a9a9a" textPosition="1">
-          <bounds x="8" y="64" width="184" height="34"/>
+          <bounds x="8" y="59" width="184" height="38"/>
           <content>Checkout integration in webshops</content>
         </child>
         <child xsi:type="canvas:CanvasModelSticky" id="id-f69cea0bf748456fb654e0bd43c562db" fillColor="#e2efda" borderColor="#9a9a9a" textPosition="1">
-          <bounds x="8" y="102" width="184" height="34"/>
+          <bounds x="8" y="96" width="184" height="49"/>
           <content>Carrier APIs and notification e-mails</content>
         </child>
         <child xsi:type="canvas:CanvasModelSticky" id="id-c9d552cac97c4038930328eff4b5450a" fillColor="#e2efda" borderColor="#9a9a9a" textPosition="1">
-          <bounds x="8" y="140" width="184" height="34"/>
+          <bounds x="8" y="144" width="184" height="49"/>
           <content>Direct sales to carriers and webshops</content>
         </child>
         <content>Channels</content>
@@ -770,21 +770,21 @@
           <content>Recipients: frequent online shoppers, Belgium first, then Benelux</content>
         </child>
         <child xsi:type="canvas:CanvasModelSticky" id="id-709109e7e8fb45eba5dd0469fcaa6fc9" fillColor="#e2efda" borderColor="#9a9a9a" textPosition="1">
-          <bounds x="8" y="88" width="184" height="54"/>
+          <bounds x="8" y="79" width="184" height="54"/>
           <content>Carriers</content>
         </child>
         <child xsi:type="canvas:CanvasModelSticky" id="id-b17923650d5a487fa877e59635d6e690" fillColor="#e2efda" borderColor="#9a9a9a" textPosition="1">
-          <bounds x="8" y="150" width="184" height="54"/>
+          <bounds x="8" y="132" width="184" height="54"/>
           <content>Webshops</content>
         </child>
         <child xsi:type="canvas:CanvasModelSticky" id="id-330752cf46ec40698db59e7424356408" fillColor="#e2efda" borderColor="#9a9a9a" textPosition="1">
-          <bounds x="8" y="212" width="184" height="54"/>
+          <bounds x="8" y="185" width="184" height="54"/>
           <content>Pickup points</content>
         </child>
         <content>Customer segments</content>
       </child>
       <child xsi:type="canvas:CanvasModelBlock" id="id-29a17a6de69a43f3b1ff6a4f23ff9cd3" textAlignment="1" fillColor="#ffffff" borderColor="#5c5c5c">
-        <bounds x="10" y="454" width="508" height="170"/>
+        <bounds x="10" y="454" width="508" height="195"/>
         <child xsi:type="canvas:CanvasModelSticky" id="id-9414bb44adc74ac69733c29b0418dc6b" fillColor="#f2f2f2" borderColor="#9a9a9a" textPosition="1">
           <bounds x="8" y="26" width="242" height="34"/>
           <content>Cloud hosting and data processing</content>
@@ -808,18 +808,22 @@
         <content>Cost structure</content>
       </child>
       <child xsi:type="canvas:CanvasModelBlock" id="id-50200a4d6ae14697a442ecb4799c3669" textAlignment="1" fillColor="#ffffff" borderColor="#5c5c5c">
-        <bounds x="522" y="454" width="504" height="170"/>
+        <bounds x="522" y="454" width="504" height="195"/>
         <child xsi:type="canvas:CanvasModelSticky" id="id-c74aff54029d4f9aba14be7cffaacfc7" fillColor="#f2f2f2" borderColor="#9a9a9a" textPosition="1">
-          <bounds x="8" y="26" width="240" height="34"/>
-          <content>Carriers and webshops: subscription or fee per optimised parcel</content>
+          <bounds x="8" y="26" width="240" height="72"/>
+          <content>Carriers: €0.15 per optimised parcel, only charged when the recipient follows the recommendation</content>
         </child>
         <child xsi:type="canvas:CanvasModelSticky" id="id-9220e584b8f441c3b82da0ef8cb496eb" fillColor="#f2f2f2" borderColor="#9a9a9a" textPosition="1">
-          <bounds x="252" y="26" width="240" height="34"/>
-          <content>Pickup points: commission per parcel</content>
+          <bounds x="252" y="26" width="240" height="72"/>
+          <content>Webshops: checkout plug-in at €99/month incl. 1,000 optimised parcels, then €0.10 per optimised parcel</content>
         </child>
         <child xsi:type="canvas:CanvasModelSticky" id="id-22d56e6c9b234e189aea850f361fc408" fillColor="#f2f2f2" borderColor="#9a9a9a" textPosition="1">
-          <bounds x="8" y="64" width="240" height="34"/>
+          <bounds x="8" y="108" width="240" height="72"/>
           <content>Recipients: the app is free</content>
+        </child>
+        <child xsi:type="canvas:CanvasModelSticky" id="id-d9309bea818541caa9ef6187d83b52ec" fillColor="#f2f2f2" borderColor="#9a9a9a" textPosition="1">
+          <bounds x="252" y="108" width="240" height="72"/>
+          <content>Pickup points: €0.05 commission per parcel that OnTrack directs to them</content>
         </child>
         <content>Revenue streams</content>
       </child>
