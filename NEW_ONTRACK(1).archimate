@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <archimate:model xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:archimate="http://www.archimatetool.com/archimate" xmlns:canvas="http://www.archimatetool.com/archimate/canvas" name="OnTrack" id="id-8df17fd651ce41e1a48049f5d61461fb" version="5.0.0">
   <folder name="Strategy" id="id-1647a507808e4ba280727753daaf1e8f" type="strategy">
     <element xsi:type="archimate:CourseOfAction" name="Staged growth over three years" id="id-33fa1aed4be745e4b2a0d8a7fb8d6b6d">
@@ -176,7 +176,7 @@
     <element xsi:type="archimate:CourseOfAction" name="Build one overview first" id="id-4f5d1064763445b0b0e04184756d480b"/>
     <element xsi:type="archimate:CourseOfAction" name="Optimise with opt-in profiles" id="id-9129e6f7ee404cf0b7bbac60a2e60ab6"/>
     <element xsi:type="archimate:CourseOfAction" name="Work with partners" id="id-f097bde2fb4e4b7f89343bee9eb56410"/>
-    </folder>
+  </folder>
   <folder name="Business" id="id-b993831b291c45b78edb2843bd35fa84" type="business">
     <element xsi:type="archimate:BusinessRole" name="Integration engineer" id="id-5a533f7a146a494784d71f51ab4bf1cb">
       <documentation>Builds and maintains the carrier connectors.</documentation>
@@ -249,7 +249,7 @@
   </folder>
   <folder name="Technology &amp; Physical" id="id-56486b53869f4602a51de523a43551b6" type="technology">
     <element xsi:type="archimate:Node" name="Cloud platform" id="id-1f0809a2c600440db71a1c5a3ba2bdd1"/>
-    </folder>
+  </folder>
   <folder name="Motivation" id="id-0a4ef090121445b8a29689ce64ffeeff" type="motivation">
     <element xsi:type="archimate:Stakeholder" name="Recipient" id="id-5802c5b75b2c414485b922ee886ae1e4">
       <documentation>Person who receives parcels from many webshops and carriers.</documentation>
@@ -272,7 +272,7 @@
     <element xsi:type="archimate:Outcome" name="Delivery recommendation live for Belgian users" id="id-3e669be1b78b40f686789f48f41e3b0a"/>
     <element xsi:type="archimate:Outcome" name="Offer for carriers and webshops live in the Benelux" id="id-749768f2b8f541f783964336f72cf556"/>
     <element xsi:type="archimate:Outcome" name="All parcels visible in one app" id="id-c969a66d5f1946248d3820d50b26b092"/>
-    </folder>
+  </folder>
   <folder name="Implementation &amp; Migration" id="id-c05d0808347a4dfa8fbbe3df663b963c" type="implementation_migration">
     <element xsi:type="archimate:Plateau" name="1 year: recipient profiles" id="id-e57e38db6eb941418606a179cbf210e7">
       <documentation>Opt-in recipient profile live and filled by the first users.</documentation>
@@ -315,9 +315,11 @@
       <documentation>Timing: 2 to 3 years</documentation>
     </element>
     <element xsi:type="archimate:Deliverable" name="Offer for carriers and webshops live" id="id-fd451c844a6b4b7ba698102eb47c02ce"/>
-    <element xsi:type="archimate:Plateau" name="3 months: prototype" id="id-e1e02c6abfa04779b5ad27e2e4763dea"><documentation>Prototype that shows the parcels of several carriers in one overview.</documentation>
+    <element xsi:type="archimate:Plateau" name="3 months: prototype" id="id-e1e02c6abfa04779b5ad27e2e4763dea">
+      <documentation>Prototype that shows the parcels of several carriers in one overview.</documentation>
     </element>
-    <element xsi:type="archimate:Plateau" name="6 months: Belgian launch" id="id-636e33c614e04304b137ea08bf141917"><documentation>Bundling and tracking live for Belgian pilot users.</documentation>
+    <element xsi:type="archimate:Plateau" name="6 months: Belgian launch" id="id-636e33c614e04304b137ea08bf141917">
+      <documentation>Bundling and tracking live for Belgian pilot users.</documentation>
     </element>
     <element xsi:type="archimate:Deliverable" name="Multi-carrier prototype" id="id-0a7e7692b3764687adce70054d7cbd57"/>
     <element xsi:type="archimate:Gap" name="Gap 1: no carrier-neutral parcel data" id="id-558562bbb40e4edab8f6082b094f3bec"/>
@@ -325,12 +327,12 @@
     <element xsi:type="archimate:Gap" name="Gap 3: no recipient profile data" id="id-b9871ff8a7a9497f923821cca291b083"/>
     <element xsi:type="archimate:Gap" name="Gap 4: no delivery recommendation" id="id-d86fde54980f4e49b2fd673241ff5326"/>
     <element xsi:type="archimate:Gap" name="Gap 5: no partner offer or Benelux coverage" id="id-df28030f15e94c41b385f737b123bc3b"/>
-    </folder>
+  </folder>
   <folder name="Other" id="id-69352c28c3fb4165b6b8d0a10bc4f00b" type="other">
     <element xsi:type="archimate:Grouping" name="Management" id="id-b6fe19d95d4e4406830c972e92c499be"/>
     <element xsi:type="archimate:Grouping" name="Core" id="id-7e09d166b738474680ea76f98ef41051"/>
     <element xsi:type="archimate:Grouping" name="Support" id="id-2179e70a5975448cbcc4e227ddde00da"/>
-    </folder>
+  </folder>
   <folder name="Relations" id="id-4c109348859a420db725f6d911f25b00" type="relations">
     <element xsi:type="archimate:AssociationRelationship" id="id-9ff862d3c3714eaea32e5989d0cf4bb8" source="id-5802c5b75b2c414485b922ee886ae1e4" target="id-b3a196d4ba974bdb8ced3b613f2ca185"/>
     <element xsi:type="archimate:AssociationRelationship" id="id-a5c78869197544e6b66b4e6ef3a0ed8e" source="id-821220975ef84d658cd566d20e16d040" target="id-b3a196d4ba974bdb8ced3b613f2ca185"/>
@@ -518,7 +520,7 @@
     <element xsi:type="archimate:AssociationRelationship" id="id-5bf5745c95c216a00f449db56d3e013b" source="id-5802c5b75b2c414485b922ee886ae1e4" target="id-20ed777fc93841f5bc3824bdf69f8c3e"/>
     <element xsi:type="archimate:AssociationRelationship" id="id-17ee3d516b0d623fdc1e130d5983c906" source="id-821220975ef84d658cd566d20e16d040" target="id-05714d94eb7c4d6fa74aa641a4375bcc"/>
     <element xsi:type="archimate:RealizationRelationship" id="id-2fb40c0bb9f4d76affaa47d989b54f8c" source="id-94dad3cd884f4de3bc8eb973af3fd44e" target="id-b1d31bdcb1394c428177b05dcee252ba"/>
-    </folder>
+  </folder>
   <folder name="Views" id="id-9af669fd886e4a3696a5e12a25cd8978" type="diagrams">
     <element xsi:type="archimate:ArchimateDiagramModel" name="Motivation View" id="id-b03fa0d0962d411887b11d5dd8beb83c">
       <child xsi:type="archimate:DiagramObject" id="id-f5ed8e0143fd4e009fc30b13cda22a2f" archimateElement="id-5802c5b75b2c414485b922ee886ae1e4">
@@ -1069,9 +1071,9 @@
       <child xsi:type="archimate:DiagramObject" id="id-86f2679d6789048b320674c4979009ae" archimateElement="id-c483c460b4a44d43a6022669a7a249ae">
         <bounds x="10" y="75" width="220" height="50"/>
       </child>
-      <child xsi:type="archimate:Note" id="id-324057a78b2cb7f06f36232188363481" fillColor="#fff2cc">
+      <child xsi:type="archimate:Note" id="id-324057a78b2cb7f06f36232188363481" fillColor="#f8cbad">
         <bounds x="240" y="75" width="140" height="50"/>
-        <content>Prepare</content>
+        <content>Build</content>
       </child>
       <child xsi:type="archimate:Note" id="id-ef41d17865093a2be282be44701997dc" fillColor="#c6e0b4">
         <bounds x="390" y="75" width="140" height="50"/>
@@ -1859,21 +1861,21 @@
             <bounds x="10" y="114" width="215" height="36"/>
           </child>
         </child>
-        <child xsi:type="archimate:DiagramObject" id="id-8304683603fd48759d33fdc01ec90ced" fillColor="#fff2cc" archimateElement="id-9df778363c8348e6a8661f44f21cd419">
+        <child xsi:type="archimate:DiagramObject" id="id-8304683603fd48759d33fdc01ec90ced" fillColor="#f8cbad" archimateElement="id-9df778363c8348e6a8661f44f21cd419">
           <bounds x="494" y="26" width="235" height="256"/>
-          <child xsi:type="archimate:DiagramObject" id="id-16f0ac0cbb584ea583a4023bf84591e6" fillColor="#fff2cc" archimateElement="id-139d4d1deee24e2bb04ff6319a32bcd7">
+          <child xsi:type="archimate:DiagramObject" id="id-16f0ac0cbb584ea583a4023bf84591e6" fillColor="#f8cbad" archimateElement="id-139d4d1deee24e2bb04ff6319a32bcd7">
             <bounds x="10" y="30" width="215" height="104"/>
-            <child xsi:type="archimate:DiagramObject" id="id-3df36311f1034452b0736be31b61e201" fillColor="#fff2cc" archimateElement="id-9fb88d49f02e4da3b78e762bd9156d6a">
+            <child xsi:type="archimate:DiagramObject" id="id-3df36311f1034452b0736be31b61e201" fillColor="#f8cbad" archimateElement="id-9fb88d49f02e4da3b78e762bd9156d6a">
               <bounds x="10" y="28" width="195" height="30"/>
             </child>
-            <child xsi:type="archimate:DiagramObject" id="id-495f2d06e4254a668aefbb4a096e3903" fillColor="#fff2cc" archimateElement="id-42cd669570b547dda659993a9b3941fc">
+            <child xsi:type="archimate:DiagramObject" id="id-495f2d06e4254a668aefbb4a096e3903" fillColor="#f8cbad" archimateElement="id-42cd669570b547dda659993a9b3941fc">
               <bounds x="10" y="64" width="195" height="30"/>
             </child>
           </child>
-          <child xsi:type="archimate:DiagramObject" id="id-4ce0ca2892b74b0e91927c23fe0128d9" fillColor="#e6e6e6" archimateElement="id-7fdfc08d25494f1db8583c5b023f0442">
+          <child xsi:type="archimate:DiagramObject" id="id-4ce0ca2892b74b0e91927c23fe0128d9" fillColor="#f8cbad" archimateElement="id-7fdfc08d25494f1db8583c5b023f0442">
             <bounds x="10" y="140" width="215" height="36"/>
           </child>
-          <child xsi:type="archimate:DiagramObject" id="id-8e72025a531b418b992554288a481374" fillColor="#e6e6e6" archimateElement="id-662cc8bb52d9472381406035bd0e6b58">
+          <child xsi:type="archimate:DiagramObject" id="id-8e72025a531b418b992554288a481374" fillColor="#fff2cc" archimateElement="id-662cc8bb52d9472381406035bd0e6b58">
             <bounds x="10" y="182" width="215" height="36"/>
           </child>
         </child>
@@ -1882,22 +1884,22 @@
           <child xsi:type="archimate:DiagramObject" id="id-cb498c67ebfa45c2bf08301a898fe778" fillColor="#f8cbad" archimateElement="id-4ed36bfa73934f1db27c3845af2f7ba0">
             <bounds x="10" y="30" width="215" height="36"/>
           </child>
-          <child xsi:type="archimate:DiagramObject" id="id-6bb02540d0e146ca80ff93d994c37691" fillColor="#e6e6e6" archimateElement="id-4574fd556b844770ad1971e1fe84aab0">
+          <child xsi:type="archimate:DiagramObject" id="id-6bb02540d0e146ca80ff93d994c37691" fillColor="#fff2cc" archimateElement="id-4574fd556b844770ad1971e1fe84aab0">
             <bounds x="10" y="72" width="215" height="36"/>
           </child>
-          <child xsi:type="archimate:DiagramObject" id="id-9760a98e05674c9abf44fc3b7a6666e4" fillColor="#e6e6e6" archimateElement="id-17fc6657073b4842a8659ec71c2f0085">
+          <child xsi:type="archimate:DiagramObject" id="id-9760a98e05674c9abf44fc3b7a6666e4" fillColor="#fff2cc" archimateElement="id-17fc6657073b4842a8659ec71c2f0085">
             <bounds x="10" y="114" width="215" height="36"/>
           </child>
         </child>
       </child>
       <child xsi:type="archimate:DiagramObject" id="id-bd5ee9cc3fb64496b70098fce7aee370" archimateElement="id-2179e70a5975448cbcc4e227ddde00da">
         <bounds x="10" y="430" width="980" height="114"/>
-        <child xsi:type="archimate:DiagramObject" id="id-cc8063741ca0471a9dc868e5dbfe7638" fillColor="#a9d08e" archimateElement="id-69f7a042e7bd4078a737fc472ad01d74">
+        <child xsi:type="archimate:DiagramObject" id="id-cc8063741ca0471a9dc868e5dbfe7638" fillColor="#c6e0b4" archimateElement="id-69f7a042e7bd4078a737fc472ad01d74">
           <bounds x="8" y="26" width="476" height="80"/>
           <child xsi:type="archimate:DiagramObject" id="id-e80507fbb57e45408d8a559d651853a6" fillColor="#a9d08e" archimateElement="id-95c43becb026486e8da9ab684d72ee2f">
             <bounds x="10" y="32" width="146" height="36"/>
           </child>
-          <child xsi:type="archimate:DiagramObject" id="id-dcca30da9cf64cf5acec7f358022a36d" fillColor="#a9d08e" archimateElement="id-80108e67b7a24daa8462f1f44882f71d">
+          <child xsi:type="archimate:DiagramObject" id="id-dcca30da9cf64cf5acec7f358022a36d" fillColor="#c6e0b4" archimateElement="id-80108e67b7a24daa8462f1f44882f71d">
             <bounds x="165" y="32" width="146" height="36"/>
           </child>
           <child xsi:type="archimate:DiagramObject" id="id-8e4cbd72f1906530bd4e60973f27bac8" fillColor="#c6e0b4" archimateElement="id-c7a1f0b24e8d4a77b5d3e96120f4a8c3">
@@ -2145,18 +2147,18 @@
             <bounds x="10" y="114" width="215" height="36"/>
           </child>
         </child>
-        <child xsi:type="archimate:DiagramObject" id="id-44ea2f733aa24faa89a550ed1f9c3b0c" fillColor="#e6e6e6" archimateElement="id-9df778363c8348e6a8661f44f21cd419">
+        <child xsi:type="archimate:DiagramObject" id="id-44ea2f733aa24faa89a550ed1f9c3b0c" fillColor="#fff2cc" archimateElement="id-9df778363c8348e6a8661f44f21cd419">
           <bounds x="494" y="26" width="235" height="256"/>
-          <child xsi:type="archimate:DiagramObject" id="id-b591dfeba2204f658f52115a55bcbdbb" fillColor="#e6e6e6" archimateElement="id-139d4d1deee24e2bb04ff6319a32bcd7">
+          <child xsi:type="archimate:DiagramObject" id="id-b591dfeba2204f658f52115a55bcbdbb" fillColor="#fff2cc" archimateElement="id-139d4d1deee24e2bb04ff6319a32bcd7">
             <bounds x="10" y="30" width="215" height="104"/>
-            <child xsi:type="archimate:DiagramObject" id="id-c6c9728896d942bdbd66b8b45f715cf7" fillColor="#e6e6e6" archimateElement="id-9fb88d49f02e4da3b78e762bd9156d6a">
+            <child xsi:type="archimate:DiagramObject" id="id-c6c9728896d942bdbd66b8b45f715cf7" fillColor="#fff2cc" archimateElement="id-9fb88d49f02e4da3b78e762bd9156d6a">
               <bounds x="10" y="28" width="195" height="30"/>
             </child>
-            <child xsi:type="archimate:DiagramObject" id="id-47cc2aaf88414b0c865c08a2ebd06679" fillColor="#e6e6e6" archimateElement="id-42cd669570b547dda659993a9b3941fc">
+            <child xsi:type="archimate:DiagramObject" id="id-47cc2aaf88414b0c865c08a2ebd06679" fillColor="#fff2cc" archimateElement="id-42cd669570b547dda659993a9b3941fc">
               <bounds x="10" y="64" width="195" height="30"/>
             </child>
           </child>
-          <child xsi:type="archimate:DiagramObject" id="id-5b044299505c473bbacb14997bbc7271" fillColor="#e6e6e6" archimateElement="id-7fdfc08d25494f1db8583c5b023f0442">
+          <child xsi:type="archimate:DiagramObject" id="id-5b044299505c473bbacb14997bbc7271" fillColor="#fff2cc" archimateElement="id-7fdfc08d25494f1db8583c5b023f0442">
             <bounds x="10" y="140" width="215" height="36"/>
           </child>
           <child xsi:type="archimate:DiagramObject" id="id-032ad2198c564f41a8caec9674d7169a" fillColor="#e6e6e6" archimateElement="id-662cc8bb52d9472381406035bd0e6b58">
@@ -2168,10 +2170,10 @@
           <child xsi:type="archimate:DiagramObject" id="id-b0f68a91f4074a08aebdd7aa2465a528" fillColor="#fff2cc" archimateElement="id-4ed36bfa73934f1db27c3845af2f7ba0">
             <bounds x="10" y="30" width="215" height="36"/>
           </child>
-          <child xsi:type="archimate:DiagramObject" id="id-c596671392854e54881d2566889f3870" fillColor="#e6e6e6" archimateElement="id-4574fd556b844770ad1971e1fe84aab0">
+          <child xsi:type="archimate:DiagramObject" id="id-c596671392854e54881d2566889f3870" fillColor="#fff2cc" archimateElement="id-4574fd556b844770ad1971e1fe84aab0">
             <bounds x="10" y="72" width="215" height="36"/>
           </child>
-          <child xsi:type="archimate:DiagramObject" id="id-ed13c9bc2e2f42ff94a9ab4bc540a20e" fillColor="#e6e6e6" archimateElement="id-17fc6657073b4842a8659ec71c2f0085">
+          <child xsi:type="archimate:DiagramObject" id="id-ed13c9bc2e2f42ff94a9ab4bc540a20e" fillColor="#fff2cc" archimateElement="id-17fc6657073b4842a8659ec71c2f0085">
             <bounds x="10" y="114" width="215" height="36"/>
           </child>
         </child>
@@ -2183,7 +2185,7 @@
           <child xsi:type="archimate:DiagramObject" id="id-b35f230f0ef14ac2960bf2c1a72d4540" fillColor="#c6e0b4" archimateElement="id-95c43becb026486e8da9ab684d72ee2f">
             <bounds x="10" y="32" width="146" height="36"/>
           </child>
-          <child xsi:type="archimate:DiagramObject" id="id-1101061256604dd0b6f677edd29bb5d6" fillColor="#f8cbad" archimateElement="id-80108e67b7a24daa8462f1f44882f71d">
+          <child xsi:type="archimate:DiagramObject" id="id-1101061256604dd0b6f677edd29bb5d6" fillColor="#c6e0b4" archimateElement="id-80108e67b7a24daa8462f1f44882f71d">
             <bounds x="165" y="32" width="146" height="36"/>
           </child>
           <child xsi:type="archimate:DiagramObject" id="id-a06edf941b328741df602b9514cea" fillColor="#c6e0b4" archimateElement="id-c7a1f0b24e8d4a77b5d3e96120f4a8c3">
@@ -2415,11 +2417,11 @@
       </child>
       <child xsi:type="archimate:Note" id="id-0e7a999fbe1943c396e9f84276b0619f" textAlignment="1" fillColor="#fce4d6">
         <bounds x="20" y="540" width="465" height="45"/>
-        <content>SWOT weakness "no profiles yet" → self-service onboarding in the app, building opt-in profiles.</content>
+        <content>SWOT weakness &quot;no profiles yet&quot; → self-service onboarding in the app, building opt-in profiles.</content>
       </child>
       <child xsi:type="archimate:Note" id="id-2ec76a3cd4ac445bb0814ad91952b008" textAlignment="1" fillColor="#fff2cc">
         <bounds x="495" y="540" width="465" height="45"/>
-        <content>SWOT threat "privacy concerns, GDPR" → explicit opt-in per data use, consent record, privacy officer.</content>
+        <content>SWOT threat &quot;privacy concerns, GDPR&quot; → explicit opt-in per data use, consent record, privacy officer.</content>
       </child>
     </element>
   </folder>
